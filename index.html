@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Teste</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="./buscacep.js"></script> 
+    <script src="./mascara.js"></script> 
+    
+    
+</head>
+<body>    
+    <div id="tema_formulario">
+        <h2>Formulário de Cadastro</h2>
+    </div>    
+        <form class="row g-3">
+            <div class="col-md-10">
+                <label for="inputEmail4" class="form-label">Nome Completo</label>
+                <input type="text" class="form-control" id="inputnomecompleto4" placeholder="Digitar nome...">
+            </div>
+            <div class="col-md-2">
+                <label for="inputState" class="form-label">Estado civil</label>
+                <select id="inputState" class="form-select">
+                    <option selected>Solteiro</option>
+                    <option selected>Casado</option>
+                    <option selected>Divorciado</option>
+                    <option selected>Viúvo</option>
+                    <option selected></option>                    
+                </select>
+            </div>
+            <div class="col-md-3">
+                <label for="inputEmail4" class="form-label">CEP</label>
+                <input type="number" class="form-control" id="cep" placeholder="Digitar apenas números...">
+            </div>
+            <div class="col-md-7">
+                <label for="inputEmail4" class="form-label">Endereço</label>
+                <input type="text" class="form-control" id="rua" placeholder="Digitar endereço...">
+            </div>
+            <div class="col-md-2">
+                <label for="inputEmail4" class="form-label">N°</label>
+                <input type="number" class="form-control" id="inputendereconumero4" placeholder="Número recidencia...">
+            </div>
+            <div class="col-md-2">
+                <label for="inputEmail4" class="form-label">Bairro</label>
+                <input type="text" class="form-control" id="bairro" placeholder="Digitar bairro...">
+            </div>
+            <div class="col-md-2">
+                <label for="inputEmail4" class="form-label">Cidade</label>
+                <input type="text" class="form-control" id="cidade" placeholder="Digitar cidade...">
+            </div>
+            <div class="col-md-2">
+                <label for="inputEmail4" class="form-label">Estado</label>
+                <input type="text" class="form-control" id="uf" placeholder="Digitar estado...">
+            </div>
+            <div class="col-md-6">
+                <label for="inputPassword4" class="form-label">Observação</label>
+                <input type="text" class="form-control" id="inputobservacao">
+            </div>
+            <div class="col-md-4">
+                <label for="inputPassword4" class="form-label">CPF/CNPJ</label>
+                <input type="text" class="form-control" id="cpf_cnpj" placeholder="Digitar seu CPF ou CNPJ...">
+            </div>
+            <div class="col-md-8">
+                <label for="inputEmail4" class="form-label">Email</label>
+                <input type="email" class="form-control" id="inputEmail4" placeholder="Digitar seu E-mail...">
+            </div>
+            
+            <div class="col-12">
+                <button type="submit" class="btn btn-primary">Cadastrar</button>
+            </div>
+        </form>
+</body>
+</html>
